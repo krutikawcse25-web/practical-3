@@ -1,0 +1,21 @@
+<html>
+<title>Practical No. 3 </title>
+<head>
+<body>
+<h1><marquee><i>Krutika wasnik</i></marquee></h1>
+<h2> USN - CS25151 </h2>
+<body bgcolor = "Lightpink">
+<h3 align = "left">2nd semester</h3>
+<h3><u>List of subject in<b> 2nd sem.</u></b></h3>
+<ol type = "1">
+<li>Smp</li>
+<li>ICLA</li>
+<li>EE</li>
+<li>CFE</li>
+<ul>
+<dt><b>optional subjects</b></dt>
+<dl><dd>nptel</dd>
+</dl>
+</body>
+</head>
+</html>
